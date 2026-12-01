@@ -1,15 +1,23 @@
 # 비밀 정보
 .env
+.env.*
 
 # 개인 메모
 notes/
 
-# 임시 파일
+# 임시 및 백업 파일
 *.tmp
+*.bak
+*.swp
 
 # 운영체제가 만드는 파일
 Thumbs.db
+desktop.ini
 .DS_Store
+
+# 에디터 및 IDE 설정
+.vscode/
+.idea/
 
 # 로그 파일
 *.log
