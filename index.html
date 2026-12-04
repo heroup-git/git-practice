@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>홍길동 소개</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    header {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 1px 3px rgba(31, 35, 40, 0.06);
+    }
+
+    header .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    section {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      box-shadow: 0 1px 3px rgba(31, 35, 40, 0.06);
+    }
+
+    section h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .profile-list li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: baseline;
+    }
+
+    .profile-label {
+      min-width: 90px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 10px;
+      font-size: 0.9rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .hobby-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .hobby-card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+    }
+
+    .hobby-card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .hobby-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-top: 4px;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 20px 14px;
+      }
+
+      header,
+      section {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">소개 페이지</span>
+      <h1>홍길동</h1>
+      <p>문서 작성과 기획을 하며 AI 도구, 글쓰기, Git에 관심을 가지고 있습니다.</p>
+    </header>
+
+    <section aria-labelledby="profile-title">
+      <h2 id="profile-title">자기소개</h2>
+      <ul class="profile-list">
+        <li>
+          <span class="profile-label">이름</span>
+          <span>홍길동</span>
+        </li>
+        <li>
+          <span class="profile-label">하는 일</span>
+          <span>문서 작성과 기획</span>
+        </li>
+        <li>
+          <span class="profile-label">관심 분야</span>
+          <div class="tags">
+            <span class="tag">AI 도구</span>
+            <span class="tag">글쓰기</span>
+            <span class="tag">Git</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="hobby-title">
+      <h2 id="hobby-title">나의 취미</h2>
+      <p class="section-intro">여가 시간에는 주로 다음과 같은 취미 활동을 즐깁니다.</p>
+      <div class="hobby-grid">
+        <article class="hobby-card">
+          <h3>독서</h3>
+          <p>새로운 분야의 책이나 기술 서적을 읽으며 지식을 넓히는 것을 좋아합니다.</p>
+        </article>
+        <article class="hobby-card">
+          <h3>산책</h3>
+          <p>가볍게 걸으며 생각을 정리하고 기분을 전환합니다. 건강에 도움이 됩니다.</p>
+        </article>
+        <article class="hobby-card">
+          <h3>코딩 연습</h3>
+          <p>작은 아이디어를 코드로 구현하며 새로운 도구를 익히고 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      홍길동의 자기소개 페이지
+    </footer>
+  </main>
+</body>
+</html>
