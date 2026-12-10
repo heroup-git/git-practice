@@ -15,7 +15,7 @@ AI와 함께 문서를 만들며 Git을 배우는 연습용 저장소 입니다.
 | [profile.md](./profile.md) | 이름, 하는 일, 관심 분야 등 기본 프로필 |
 | [hobby.md](./hobby.md) | 여가 시간에 즐기는 취미 소개 |
 | [todo.md](./todo.md) | 앞으로 진행할 학습 및 작업 목록 |
-| [index.html](./index.html) | 소개 웹페이지. profile.md와 hobby.md 내용을 담았습니다. |
+| [index.html](./index.html) | 소개 웹페이지. profile.md, hobby.md, todo.md 내용을 담았습니다. |
 | [.env.example](./.env.example) | 환경 변수(`.env`) 설정을 위한 예시 파일 |
 | [.gitignore](./.gitignore) | `.env`, 임시 파일, 로그 등 Git 추적에서 제외할 파일 규칙 |
 | [.env.example](./.env.example) | 환경 변수(`.env`) 설정을 위한 예시 파일 |
